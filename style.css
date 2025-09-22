@@ -1,0 +1,87 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  background: #0028B8;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #4DA3FF;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 400px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: brown
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #D936D3;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: pink;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+p {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+    align-items: flex-start; 
+  }
+
+  .container {
+    width: 100%;
+    max-width: none;
+    padding: 1.2rem;
+    border-radius: 8px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  input, textarea, button {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+
+  a {
+    font-size: 13px;
+  }
+}
